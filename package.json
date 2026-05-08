@@ -1,0 +1,51 @@
+{
+  "name": "mustiaussy",
+  "displayName": "Mustia",
+  "description": "VS Code weeding workbench using library MUSTIE criteria for personal file and paper collections.",
+  "version": "0.1.0",
+  "publisher": "mojomast",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mojomast/mustiaussy.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/src/extension.js",
+  "activationEvents": [
+    "onCommand:mustia.openWorkbench",
+    "onCommand:mustia.analyzeSample",
+    "onCommand:mustia.exportPolicy"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "mustia.openWorkbench",
+        "title": "Mustia: Open Weeding Workbench"
+      },
+      {
+        "command": "mustia.analyzeSample",
+        "title": "Mustia: Analyze Sample Collection"
+      },
+      {
+        "command": "mustia.exportPolicy",
+        "title": "Mustia: Export Collection Policy"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "check": "tsc --noEmit -p ./",
+    "test": "npm run compile && node --test out/test/suite/**/*.test.js",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  }
+}

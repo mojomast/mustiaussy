@@ -1,0 +1,8 @@
+node_modules/
+out/
+.vscode-test/
+*.vsix
+.built
+.failed
+.DS_Store
+npm-debug.log*
